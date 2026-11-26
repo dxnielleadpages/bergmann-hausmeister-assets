@@ -1,0 +1,138 @@
+[
+  {
+    "file": "treppenhaus",
+    "scene": "treppenhaus",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Wischmopp reinigt eine Treppenstufe"
+  },
+  {
+    "file": "rasen",
+    "scene": "rasen",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Rasenmäher mäht eine Bahn"
+  },
+  {
+    "file": "hecke",
+    "scene": "hecke",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Elektrische Heckenschere schneidet einen kleinen Baum in Form"
+  },
+  {
+    "file": "reparatur",
+    "scene": "reparatur",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Schraubenschlüssel zieht eine Mutter an"
+  },
+  {
+    "file": "sanierung",
+    "scene": "sanierung",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Farbroller streicht eine Wand"
+  },
+  {
+    "file": "winter",
+    "scene": "winter",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Schneeschieber räumt einen gestreuten Weg"
+  },
+  {
+    "file": "tonnen",
+    "scene": "tonnen",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Mülltonne wird an ihren Platz gerollt"
+  },
+  {
+    "file": "reinigung",
+    "scene": "reinigung",
+    "zone": null,
+    "w": 400,
+    "h": 300,
+    "label": "Besen kehrt Laub von einer Terrasse"
+  },
+  {
+    "file": "lot",
+    "scene": "lot",
+    "zone": null,
+    "w": 1000,
+    "h": 1000,
+    "label": "Werkzeugwand im Haus mit Wasserwaage, Hammer, Zollstock und Schraubendreher"
+  },
+  {
+    "file": "objekt",
+    "scene": "objekt",
+    "zone": null,
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-garten",
+    "scene": "objekt",
+    "zone": "garten",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-hecke",
+    "scene": "objekt",
+    "zone": "hecke",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-sanierung",
+    "scene": "objekt",
+    "zone": "sanierung",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-reparatur",
+    "scene": "objekt",
+    "zone": "reparatur",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-treppenhaus",
+    "scene": "objekt",
+    "zone": "treppenhaus",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-tonnen",
+    "scene": "objekt",
+    "zone": "tonnen",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  },
+  {
+    "file": "objekt-winter",
+    "scene": "objekt",
+    "zone": "winter",
+    "w": 1140,
+    "h": 880,
+    "label": "Mehrfamilienhaus im Schnitt mit offener Wohnung und Treppenhaus, davor Garten mit kleinem Baum, Mülltonnen und Weg: ein Hausmeister kümmert sich um alles"
+  }
+]
